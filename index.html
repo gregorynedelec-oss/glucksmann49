@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Le Maine-et-Loire avec Glucksmann – La tournée</title>
+<style>
+:root{--bg:#173d8a;--pk:#e6007e;--tx:#fff;--card:#fff;--ink:#173d8a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:"Arial Narrow",Impact,Arial,sans-serif}
+h1{font-size:clamp(28px,6vw,48px);text-transform:uppercase;font-style:italic;margin:0;line-height:1}h1 span{color:var(--pk)}
+header{padding:24px 20px 8px;max-width:1000px;margin:auto}header p{margin:8px 0 0;opacity:.85}
+.grid{display:grid;grid-template-columns:1.1fr 1fr;gap:20px;max-width:1000px;margin:auto;padding:12px 20px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.map{background:rgba(255,255,255,.08);border-radius:16px;padding:12px}
+svg{width:100%;height:auto;display:block}.dep{fill:#fff;stroke:var(--pk);stroke-width:3}
+.pin{opacity:0;transform:translateY(-60px);transition:transform .6s cubic-bezier(.3,1.6,.5,1),opacity .3s}
+.pin.on{opacity:1;transform:none}.pin circle{fill:var(--pk);stroke:#fff;stroke-width:2}.pin text{font-size:13px;font-weight:700;fill:var(--ink);paint-order:stroke;stroke:#fff;stroke-width:3}
+.pin.cur circle{fill:var(--ink)}
+.side{display:flex;flex-direction:column;gap:12px}
+.photo{aspect-ratio:4/3;border-radius:16px;background:linear-gradient(135deg,var(--pk),#7b2ff7);display:flex;align-items:flex-end;padding:16px;font-size:26px;font-weight:700;text-transform:uppercase;font-style:italic;background-size:cover;background-position:center;transition:opacity .3s}
+.count{font-size:20px}.count b{color:var(--pk);background:#fff;padding:2px 10px;border-radius:6px}
+button{font:inherit;font-weight:700;text-transform:uppercase;border:0;border-radius:8px;padding:12px 16px;background:var(--pk);color:#fff;cursor:pointer}
+button.alt{background:#fff;color:var(--ink)}
+form{background:var(--card);color:var(--ink);border-radius:16px;padding:20px;max-width:960px;margin:12px 20px 32px;display:grid;gap:10px}
+@media(min-width:1000px){form{margin:12px auto 32px}}
+form h2{margin:0;text-transform:uppercase;font-style:italic}label{font-size:14px;display:grid;gap:4px}
+input,textarea{font:inherit;padding:10px;border:2px solid #cfd8ef;border-radius:8px}
+.cta{text-align:center;padding:12px 20px 36px}.cta a{display:inline-block;background:var(--pk);color:#fff;font-weight:700;text-transform:uppercase;padding:14px 22px;border-radius:8px;text-decoration:none}
+</style></head><body>
+<header><h1>Le Maine-et-Loire <span>avec Glucksmann</span></h1><p>Notre tournée du département : la carte se remplit à chaque étape.</p></header>
+<div class="grid">
+<div class="map"><svg viewBox="-10 -10 580 456" aria-label="Carte du Maine-et-Loire"><path class="dep" d="M38,17L41,4L42,0L51,5L62,12L77,17L88,14L100,18L110,20L115,17L119,19L127,23L136,22L139,15L139,7L146,11L152,12L165,23L182,24L190,21L200,26L206,29L211,32L215,36L224,34L230,35L242,35L251,38L261,38L268,31L273,28L283,29L295,21L293,13L304,15L313,21L325,22L332,20L338,20L344,25L345,33L352,41L349,46L358,47L368,47L379,48L385,50L395,55L404,45L412,47L413,53L402,59L404,71L408,82L425,88L432,90L437,84L443,76L450,80L456,82L470,89L482,94L488,98L502,105L515,106L523,111L527,116L533,114L542,105L549,103L553,102L560,114L556,122L550,129L546,140L552,147L556,149L551,166L546,176L542,194L538,207L536,214L542,223L530,232L526,246L512,261L506,274L506,282L501,294L503,307L501,312L497,320L498,333L490,338L476,337L465,359L468,369L462,373L451,370L442,377L441,387L429,392L425,385L414,385L427,372L417,367L412,369L402,371L393,366L385,366L378,367L367,374L353,372L347,374L337,379L327,383L316,385L307,391L312,383L312,378L303,378L292,383L280,389L285,401L282,405L276,412L270,419L262,424L256,423L248,424L241,420L237,427L229,426L218,422L209,425L203,419L197,423L192,428L186,425L175,432L173,436L163,434L160,426L154,423L151,421L150,417L145,421L141,423L137,420L134,415L132,414L124,410L118,418L110,419L102,416L96,414L87,413L77,408L76,404L84,400L84,389L74,386L67,378L61,372L50,370L40,372L44,364L43,356L43,349L47,347L53,346L55,341L61,336L65,331L68,326L62,320L63,311L59,304L59,294L49,294L41,295L35,292L30,284L28,277L27,269L22,265L14,263L8,263L0,263L15,248L35,243L51,238L62,234L77,230L95,228L113,231L126,229L135,227L142,218L140,207L143,201L141,191L136,174L133,165L120,166L109,158L112,141L109,136L106,131L110,128L114,123L122,114L115,109L104,108L93,103L82,98L73,95L70,84L68,77L61,75L63,67L60,57L56,49L49,47L37,40L40,32L38,25L38,17Z"/><g id="pins"></g></svg></div>
+<div class="side"><div class="photo" id="photo"></div><div class="count"><b id="n">0</b> étapes sur la carte</div>
+<div style="display:flex;gap:8px"><button id="play">▶ Rejouer la tournée</button><button class="alt" id="skip">Tout afficher</button></div></div>
+</div>
+<div class="cta"><a href="https://www.facebook.com/" id="fb">Suivez la page Le Maine-et-Loire avec Glucksmann</a></div>
+<script>
+// Étapes : à modifier. photo: lien/data-URI d'une image (facultatif)
+// Pour chaque ville : mettre la photo dans le dossier photos/ avec ce nom de fichier (jpg).
+const STOPS=[{n:"Angers",x:283,y:172,photo:"photos/angers.jpg"},{n:"Cholet",x:168,y:390,photo:"photos/cholet.jpg"},{n:"Saumur",x:450,y:286,photo:"photos/saumur.jpg"},{n:"Segré",x:169,y:62,photo:"photos/segre.jpg"},{n:"Baugé",x:442,y:140,photo:"photos/bauge.jpg"},{n:"Chalonnes",x:210,y:239,photo:"photos/chalonnes.jpg"},{n:"Doué-la-Fontaine",x:382,y:322,photo:"photos/doue.jpg"},{n:"Candé",x:114,y:129,photo:"photos/cande.jpg"}];
+const pins=document.getElementById("pins"),ph=document.getElementById("photo"),N=document.getElementById("n");
+const NS="http://www.w3.org/2000/svg";let els=[],timer;
+STOPS.forEach(s=>{const g=document.createElementNS(NS,"g");g.setAttribute("class","pin");g.innerHTML=`<g transform="translate(${s.x},${s.y})"><circle r="9"/><text x="13" y="5">${s.n}</text></g>`;g.style.cursor="pointer";g.onclick=()=>{clearInterval(timer);show(els.indexOf(g))};pins.appendChild(g);els.push(g)});
+function show(i){els[i].classList.add("on");els.forEach((e,j)=>e.classList.toggle("cur",j===i));const s=STOPS[i];
+ph.textContent=s.n;ph.style.backgroundImage="";if(s.photo){const im=new Image();im.onload=()=>{ph.style.backgroundImage=`url(${s.photo})`;ph.textContent=""};im.src=s.photo}N.textContent=els.filter(e=>e.classList.contains("on")).length}
+function play(){clearInterval(timer);els.forEach(e=>e.classList.remove("on","cur"));N.textContent=0;let i=0;show(0);timer=setInterval(()=>{i++;if(i>=STOPS.length){clearInterval(timer);return}show(i)},1600)}
+document.getElementById("play").onclick=play;
+document.getElementById("skip").onclick=()=>{clearInterval(timer);els.forEach(e=>e.classList.add("on"));N.textContent=STOPS.length};
+setTimeout(play,500);
+</script></body></html>
